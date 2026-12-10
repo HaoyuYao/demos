@@ -33,6 +33,177 @@
     "physics": "./scenes/real2sim_soft_legos/physics.zip"
   },
   {
+    "id": "holoassist_lens_detach_attach",
+    "slug": "holoassist_lens_detach_attach",
+    "title": "镜头拆装",
+    "description": "HoloAssist · 单反机身与镜头，旋转卸下、对准并装回",
+    "width": 454,
+    "height": 256,
+    "duration": 31.997867,
+    "fps": 30,
+    "video": "./scenes/holoassist_lens_detach_attach/source.mp4",
+    "glb": "./scenes/holoassist_lens_detach_attach/scene.glb",
+    "frame": "./frames/holoassist_lens_detach_attach.jpg",
+    "camera": {
+      "name": "First_frame",
+      "position": [
+        0.0,
+        -0.3193236,
+        0.56344372
+      ],
+      "fx": 363.00000000000006,
+      "fy": 363.00000000000006,
+      "cx": 227.0,
+      "cy": 128.0,
+      "orbitDistance": 0.57,
+      "quat": [
+        0.96363044,
+        0.26723838,
+        0.0,
+        0.0
+      ]
+    },
+    "physics": "./scenes/holoassist_lens_detach_attach/physics.zip"
+  },
+  {
+    "id": "holoassist_hinged_battery_door",
+    "slug": "holoassist_hinged_battery_door",
+    "title": "相机电池仓门",
+    "description": "HoloAssist · 单反电池仓门开合、电池取放",
+    "width": 454,
+    "height": 256,
+    "duration": 32.9978,
+    "fps": 30,
+    "video": "./scenes/holoassist_hinged_battery_door/source.mp4",
+    "glb": "./scenes/holoassist_hinged_battery_door/scene.glb",
+    "frame": "./frames/holoassist_hinged_battery_door.jpg",
+    "camera": {
+      "name": "first_frame",
+      "position": [
+        0.0,
+        -0.56,
+        0.48
+      ],
+      "fx": 395.0,
+      "fy": 395.0,
+      "cx": 227.0,
+      "cy": 128.0,
+      "orbitDistance": 0.65,
+      "xyaxes": [
+        0.99813479,
+        -0.033249419,
+        -0.051199615,
+        0.061048541,
+        0.54362321,
+        0.83710623
+      ]
+    },
+    "physics": "./scenes/holoassist_hinged_battery_door/physics.zip"
+  },
+  {
+    "id": "holoassist_capsule_and_machine",
+    "slug": "holoassist_capsule_and_machine",
+    "title": "胶囊咖啡机",
+    "description": "HoloAssist · 咖啡机、胶囊与活动机构，装入胶囊",
+    "width": 454,
+    "height": 256,
+    "duration": 29.999,
+    "fps": 30,
+    "video": "./scenes/holoassist_capsule_and_machine/source.mp4",
+    "glb": "./scenes/holoassist_capsule_and_machine/scene.glb",
+    "frame": "./frames/holoassist_capsule_and_machine.jpg",
+    "camera": {
+      "name": "Frame_0000",
+      "position": [
+        -0.3191399,
+        -0.36994377,
+        1.2463499
+      ],
+      "fx": 286.753,
+      "fy": 286.753,
+      "cx": 227.0,
+      "cy": 128.0,
+      "orbitDistance": 0.753,
+      "xyaxes": [
+        0.93719684,
+        -0.34772418,
+        -0.027385874,
+        0.25078201,
+        0.61717903,
+        0.74578712
+      ]
+    },
+    "physics": "./scenes/holoassist_capsule_and_machine/physics.zip"
+  },
+  {
+    "id": "holoassist_printer_cover",
+    "slug": "holoassist_printer_cover",
+    "title": "打印机检修盖",
+    "description": "HoloAssist · 打开打印机盖检查墨盒区域并合盖",
+    "width": 454,
+    "height": 256,
+    "duration": 22.994148,
+    "fps": 26.48,
+    "video": "./scenes/holoassist_printer_cover/source.mp4",
+    "glb": "./scenes/holoassist_printer_cover/scene.glb",
+    "frame": "./frames/holoassist_printer_cover.jpg",
+    "camera": {
+      "name": "first_frame",
+      "position": [
+        -0.019903,
+        -0.46119499,
+        1.57003
+      ],
+      "fx": 369.0400079179974,
+      "fy": 369.0400079179974,
+      "cx": 227.0,
+      "cy": 128.0,
+      "orbitDistance": 0.65,
+      "xyaxes": [
+        0.99986076,
+        0.014235166,
+        0.0087098265,
+        -0.016633093,
+        0.89249361,
+        0.45075321
+      ]
+    },
+    "physics": "./scenes/holoassist_printer_cover/physics.zip"
+  },
+  {
+    "id": "holoassist_mount_assembly_disassembly",
+    "slug": "holoassist_mount_assembly_disassembly",
+    "title": "运动相机支架",
+    "description": "HoloAssist · 运动相机安装座的连接与拆卸",
+    "width": 454,
+    "height": 256,
+    "duration": 37.040065,
+    "fps": 24.46,
+    "video": "./scenes/holoassist_mount_assembly_disassembly/source.mp4",
+    "glb": "./scenes/holoassist_mount_assembly_disassembly/scene.glb",
+    "frame": "./frames/holoassist_mount_assembly_disassembly.jpg",
+    "camera": {
+      "name": "first_frame",
+      "position": [
+        0.0,
+        -0.412989855,
+        1.26999998
+      ],
+      "fx": 317.5000001843445,
+      "fy": 317.5000001843445,
+      "cx": 227.0,
+      "cy": 128.0,
+      "orbitDistance": 0.64,
+      "quat": [
+        0.942201853,
+        0.333651185,
+        0.0101939626,
+        -0.0287868716
+      ]
+    },
+    "physics": "./scenes/holoassist_mount_assembly_disassembly/physics.zip"
+  },
+  {
     "id": "01",
     "slug": "01_magazine_stacking",
     "title": "杂志叠放",

@@ -9,7 +9,7 @@ const video=$('video'), guide=$('guide'), simStatus=$('simStatus');
 let sceneEntry, modelView, simView, engine, loader;
 let running=false, mode='select', focused=null;
 const timecode=seconds=>Math.floor(seconds/60)+':'+String(Math.floor(seconds%60)).padStart(2,'0');
-const scenes=await fetch('./catalog.json').then(r=>r.json());
+const scenes=await fetch('./catalog.json', {cache:'no-cache'}).then(r=>r.json());
 
 function setNotice(id,message){
   const el=$(id).querySelector('.notice');
