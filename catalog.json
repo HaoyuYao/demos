@@ -204,6 +204,350 @@
     "physics": "./scenes/holoassist_mount_assembly_disassembly/physics.zip"
   },
   {
+    "id": "11",
+    "slug": "11_machine_sewing",
+    "title": "缝纫机送布",
+    "description": "在缝纫机上送布并剪线",
+    "width": 1280,
+    "height": 720,
+    "duration": 22.022,
+    "fps": 29.97,
+    "video": "./scenes/11_machine_sewing/source.mp4",
+    "glb": "./scenes/11_machine_sewing/scene.glb",
+    "frame": "./frames/11.jpg",
+    "camera": {
+      "name": "First_frame",
+      "position": [
+        -0.196700543,
+        -0.416979998,
+        1.6138078
+      ],
+      "fx": 805.0000004932897,
+      "fy": 805.0000004932897,
+      "cx": 640.0,
+      "cy": 360.0,
+      "orbitDistance": 0.89,
+      "quat": [
+        0.980290473,
+        0.18689622,
+        -0.0548114106,
+        -0.0331061259
+      ]
+    },
+    "physics": "./scenes/11_machine_sewing/physics.zip"
+  },
+  {
+    "id": "12",
+    "slug": "12_lid_tape_box",
+    "title": "收纳盒与胶带",
+    "description": "取下大盖、将胶带卷放入盒内并盖回",
+    "width": 848,
+    "height": 480,
+    "duration": 21.0,
+    "fps": 30,
+    "video": "./scenes/12_lid_tape_box/source.mp4",
+    "glb": "./scenes/12_lid_tape_box/scene.glb",
+    "frame": "./frames/12.jpg",
+    "camera": {
+      "name": "First_frame",
+      "position": [
+        -9.772e-05,
+        -0.20144678,
+        0.73036781
+      ],
+      "fx": 649.9999999999999,
+      "fy": 649.9999999999999,
+      "cx": 424.0,
+      "cy": 240.0,
+      "orbitDistance": 0.72,
+      "xyaxes": [
+        0.998113751,
+        -0.0612151995,
+        -0.00465210015,
+        0.0609696582,
+        0.979531646,
+        0.191834405
+      ]
+    },
+    "physics": "./scenes/12_lid_tape_box/physics.zip"
+  },
+  {
+    "id": "13",
+    "slug": "13_weigh_with_tongs",
+    "title": "夹取称重",
+    "description": "把蓝碗放到电子秤上，用夹具从白盘转移小件",
+    "width": 848,
+    "height": 480,
+    "duration": 35.633333,
+    "fps": 30,
+    "video": "./scenes/13_weigh_with_tongs/source.mp4",
+    "glb": "./scenes/13_weigh_with_tongs/scene.glb",
+    "frame": "./frames/13.jpg",
+    "camera": {
+      "name": "first_frame",
+      "position": [
+        -0.0480105691,
+        -0.118702471,
+        1.4660852
+      ],
+      "fx": 555.6486694171748,
+      "fy": 555.6486694171748,
+      "cx": 424.0,
+      "cy": 240.0,
+      "orbitDistance": 0.72,
+      "xyaxes": [
+        0.988828599,
+        0.0166028906,
+        -0.148129717,
+        0.0136526302,
+        0.979511678,
+        0.200924158
+      ]
+    },
+    "physics": "./scenes/13_weigh_with_tongs/physics.zip"
+  },
+  {
+    "id": "14",
+    "slug": "14_unplug_adapter",
+    "title": "拔出电源插头",
+    "description": "双手配合从插线板拔下插头",
+    "width": 848,
+    "height": 480,
+    "duration": 10.0,
+    "fps": 30,
+    "video": "./scenes/14_unplug_adapter/source.mp4",
+    "glb": "./scenes/14_unplug_adapter/scene.glb",
+    "frame": "./frames/14.jpg",
+    "camera": {
+      "name": "first_frame",
+      "position": [
+        0.05015935,
+        -0.495265365,
+        0.488755107
+      ],
+      "fx": 633.695,
+      "fy": 633.695,
+      "cx": 424.0,
+      "cy": 240.0,
+      "orbitDistance": 0.65,
+      "xyaxes": [
+        0.973680735,
+        -0.176153034,
+        -0.144623458,
+        0.223192587,
+        0.608426452,
+        0.761578918
+      ]
+    },
+    "physics": "./scenes/14_unplug_adapter/physics.zip"
+  },
+  {
+    "id": "15",
+    "slug": "15_test_tube_rack",
+    "title": "试管取放",
+    "description": "从架上取透明管并双手对位操作，最后放回",
+    "width": 848,
+    "height": 480,
+    "duration": 24.0,
+    "fps": 30,
+    "video": "./scenes/15_test_tube_rack/source.mp4",
+    "glb": "./scenes/15_test_tube_rack/scene.glb",
+    "frame": "./frames/15.jpg",
+    "camera": {
+      "name": "Frame_0",
+      "position": [
+        -0.037551494,
+        -0.39203195,
+        0.36699566
+      ],
+      "fx": 621.4476460521417,
+      "fy": 621.4476460521417,
+      "cx": 424.0,
+      "cy": 240.0,
+      "orbitDistance": 0.51,
+      "xyaxes": [
+        0.99034057,
+        -0.13337114,
+        0.037917005,
+        0.084058327,
+        0.79497398,
+        0.60079162
+      ]
+    },
+    "physics": "./scenes/15_test_tube_rack/physics.zip"
+  },
+  {
+    "id": "16",
+    "slug": "16_scissors_cardboard",
+    "title": "剪刀裁纸板",
+    "description": "用带转轴的剪刀裁剪硬纸板",
+    "width": 848,
+    "height": 480,
+    "duration": 22.0,
+    "fps": 30,
+    "video": "./scenes/16_scissors_cardboard/source.mp4",
+    "glb": "./scenes/16_scissors_cardboard/scene.glb",
+    "frame": "./frames/16.jpg",
+    "camera": {
+      "name": "Frame_0000",
+      "position": [
+        0.206407,
+        -0.195903,
+        1.10413
+      ],
+      "fx": 608.983,
+      "fy": 608.983,
+      "cx": 424.0,
+      "cy": 240.0,
+      "orbitDistance": 0.42,
+      "xyaxes": [
+        0.991097629,
+        -0.129401714,
+        -0.0313153043,
+        0.131150752,
+        0.908443511,
+        0.396900266
+      ]
+    },
+    "physics": "./scenes/16_scissors_cardboard/physics.zip"
+  },
+  {
+    "id": "17",
+    "slug": "17_adjust_desk_lamp",
+    "title": "调节台灯",
+    "description": "双手转动台灯灯罩并调整支臂，桌上另有灯泡",
+    "width": 848,
+    "height": 480,
+    "duration": 32.0,
+    "fps": 30,
+    "video": "./scenes/17_adjust_desk_lamp/source.mp4",
+    "glb": "./scenes/17_adjust_desk_lamp/scene.glb",
+    "frame": "./frames/17.jpg",
+    "camera": {
+      "name": "first_frame",
+      "position": [
+        0.207707673,
+        -0.43236056,
+        1.64441729
+      ],
+      "fx": 719.2837083738011,
+      "fy": 719.2837083738011,
+      "cx": 424.0,
+      "cy": 240.0,
+      "orbitDistance": 0.7,
+      "quat": [
+        0.969627857,
+        0.236309841,
+        0.0607852787,
+        -0.0168721937
+      ]
+    },
+    "physics": "./scenes/17_adjust_desk_lamp/physics.zip"
+  },
+  {
+    "id": "18",
+    "slug": "18_toothpaste_brush",
+    "title": "牙刷挤牙膏",
+    "description": "打开牙膏并将牙膏挤到牙刷上，旁边有漱口杯",
+    "width": 848,
+    "height": 480,
+    "duration": 29.0,
+    "fps": 30,
+    "video": "./scenes/18_toothpaste_brush/source.mp4",
+    "glb": "./scenes/18_toothpaste_brush/scene.glb",
+    "frame": "./frames/18.jpg",
+    "camera": {
+      "name": "first_frame",
+      "position": [
+        -0.00861361157,
+        -0.49384892,
+        0.430169106
+      ],
+      "fx": 666.3869649999998,
+      "fy": 666.3869649999998,
+      "cx": 424.0,
+      "cy": 240.0,
+      "orbitDistance": 0.62,
+      "xyaxes": [
+        0.991435826,
+        0.0666712373,
+        -0.112293936,
+        0.0391751193,
+        0.668434918,
+        0.742738247
+      ]
+    },
+    "physics": "./scenes/18_toothpaste_brush/physics.zip"
+  },
+  {
+    "id": "19",
+    "slug": "19_sponge_plate",
+    "title": "海绵擦盘",
+    "description": "拿起海绵擦盘子并将海绵放回",
+    "width": 848,
+    "height": 480,
+    "duration": 15.0,
+    "fps": 30,
+    "video": "./scenes/19_sponge_plate/source.mp4",
+    "glb": "./scenes/19_sponge_plate/scene.glb",
+    "frame": "./frames/19.jpg",
+    "camera": {
+      "name": "first_frame",
+      "position": [
+        -0.0293455669,
+        -0.539257678,
+        1.22952734
+      ],
+      "fx": 650.2368013076062,
+      "fy": 650.2368013076062,
+      "cx": 424.0,
+      "cy": 240.0,
+      "orbitDistance": 0.65,
+      "xyaxes": [
+        0.977409062,
+        -0.208129595,
+        0.036791271,
+        0.109696115,
+        0.648331801,
+        0.753413988
+      ]
+    },
+    "physics": "./scenes/19_sponge_plate/physics.zip"
+  },
+  {
+    "id": "20",
+    "slug": "20_drawer_retrieval",
+    "title": "抽屉取物",
+    "description": "从橙色桌面抽屉中取出小件",
+    "width": 848,
+    "height": 480,
+    "duration": 25.0,
+    "fps": 30,
+    "video": "./scenes/20_drawer_retrieval/source.mp4",
+    "glb": "./scenes/20_drawer_retrieval/scene.glb",
+    "frame": "./frames/20.jpg",
+    "camera": {
+      "name": "01_first_frame",
+      "position": [
+        -0.104789346,
+        -0.530872464,
+        1.19945991
+      ],
+      "fx": 625.9606154845999,
+      "fy": 625.9606154845999,
+      "cx": 424.0,
+      "cy": 240.0,
+      "orbitDistance": 0.63,
+      "quat": [
+        0.907338917,
+        0.372293741,
+        -0.0439314432,
+        -0.190272018
+      ]
+    },
+    "physics": "./scenes/20_drawer_retrieval/physics.zip"
+  },
+  {
     "id": "01",
     "slug": "01_magazine_stacking",
     "title": "杂志叠放",
