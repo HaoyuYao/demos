@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="application-name" content="tabletop-workbench">
+  <meta name="theme-color" content="#182737">
+  <title>Tabletop · 场景工作台</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%23182737'/%3E%3Cpath d='m7 15 13-7 13 7-13 8zM7 21l13 7 13-7M7 27l13 7 13-7' fill='none' stroke='%2395e3cf' stroke-width='2.5' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./style.css">
+  <script type="importmap">{"imports":{"three":"./vendor/three/build/three.module.min.js","three/addons/":"./vendor/three/examples/jsm/","@mujoco/mujoco":"./vendor/mujoco/mujoco.js"}}</script>
+</head>
+<body>
+  <header class="topbar">
+    <button id="toggleLibrary" class="icon top-icon" aria-label="切换场景目录" title="切换场景目录" aria-expanded="true"><i data-icon="sidebar"></i></button>
+    <div class="brand"><i data-icon="layers"></i><strong>Tabletop</strong></div><span class="top-rule"></span><span class="product">场景工作台</span>
+    <button id="help" class="help"><i data-icon="help"></i><span>操作指南</span></button>
+  </header>
+  <div class="layout">
+    <aside id="library" aria-label="场景目录"><div class="side-title"><h2>场景目录</h2><span class="count mono">10</span></div><nav id="scenes" aria-label="选择场景"></nav></aside>
+    <main>
+      <div class="scene-heading"><div><div id="slug" class="slug mono"></div><h1 id="title">场景工作台</h1><p id="description"></p></div><div class="metadata" id="metadata"></div></div>
+      <div class="workspace-head"><h2><i data-icon="panels"></i>场景对照</h2><button id="align" class="button"><i data-icon="focus"></i>回到首帧视角</button></div>
+      <section class="panels" aria-label="场景对照">
+        <article class="card" id="videoCard"><div class="card-head"><h3><i data-icon="film"></i>原视频</h3><span class="filetag mono">MP4</span><button class="icon expand" aria-label="放大原视频" title="放大视图"><i data-icon="expand"></i></button></div>
+          <div class="stage" id="videoStage"><video id="video" playsinline preload="metadata"></video><div class="notice" hidden></div></div>
+          <div class="card-foot player"><button id="videoPlay" class="icon" aria-label="播放视频" title="播放视频"><i data-icon="play"></i></button><input id="seek" type="range" min="0" max="1" value="0" step="any" aria-label="视频进度"><span class="mono" id="videoTime">0:00</span><button id="videoRewind" class="icon" aria-label="视频回到首帧" title="视频回到首帧"><i data-icon="rewind"></i></button></div>
+        </article>
+        <article class="card" id="glbCard"><div class="card-head"><h3><i data-icon="box"></i>重建场景</h3><span class="filetag mono">GLB</span><button class="icon expand" aria-label="放大重建场景" title="放大视图"><i data-icon="expand"></i></button></div>
+          <div class="stage"><div class="surface" id="glbView"></div><div class="notice" role="status" hidden></div></div>
+          <div class="card-foot"><label class="check"><input id="glbOverlay" type="checkbox">叠加首帧</label><button class="icon" id="glbHome" aria-label="恢复重建首帧视角" title="恢复首帧视角"><i data-icon="focus"></i></button></div>
+        </article>
+        <article class="card" id="simCard"><div class="card-head"><h3><i data-icon="activity"></i>物理仿真</h3><span class="filetag mono">MuJoCo</span><button class="icon expand" aria-label="放大物理仿真" title="放大视图"><i data-icon="expand"></i></button></div>
+          <div class="stage"><div class="surface" id="simView"></div><div class="notice" role="status" hidden></div></div>
+          <div class="card-foot"><label class="check"><input id="simOverlay" type="checkbox">叠加首帧</label><span class="simClock mono" id="simTime">0.00 s</span><button class="icon" id="simHome" aria-label="恢复仿真首帧视角" title="恢复首帧视角"><i data-icon="focus"></i></button></div>
+        </article>
+      </section>
+      <section class="console"><div class="console-heading"><h2><i data-icon="sliders"></i>仿真控制</h2><span class="status" id="simStatus">载入中</span></div>
+        <div class="toolbar"><div class="transport"><button id="run" class="button primary" disabled><i data-icon="play"></i><span>运行仿真</span></button><button class="button" id="reset" disabled><i data-icon="reset"></i>重置</button></div>
+          <div class="axis-tools" aria-label="物体工具"><button data-mode="select" aria-pressed="true"><i data-icon="pointer"></i>选择</button><button data-mode="translate" aria-pressed="false"><i data-icon="move"></i>平移</button><button data-mode="rotate" aria-pressed="false"><i data-icon="rotate"></i>旋转</button></div></div>
+        <p id="toolHint" class="hint"></p>
+      </section>
+      <section class="inspector"><div class="inspector-head"><h2><i data-icon="inspect"></i>物体属性</h2><select id="bodyPicker" aria-label="选择仿真物体" disabled><option>选择物体…</option></select></div><div id="properties"></div></section>
+    </main>
+  </div>
+  <dialog id="guide"><div class="dialog-title"><h2>操作指南</h2><button class="icon" id="closeHelp" aria-label="关闭操作指南"><i data-icon="close"></i></button></div>
+    <dl><dt>对照首帧</dt><dd>两个 3D 视图从场景相机出发。「叠加首帧」显示半透明原图，「回到首帧视角」同时恢复相机并将视频定位到开头。</dd>
+    <dt>浏览场景</dt><dd>在 3D 视图空白处拖动可绕看，滚轮缩放，右键拖动可移动视角。点视图右上角可放大，再次点击或按 Esc 返回。</dd>
+    <dt>查看与编辑物体</dt><dd>点击仿真中的物体，或从属性面板的列表选择。暂停时选择平移或旋转工具并拖动坐标轴。滑动与铰链关节可在属性面板中调节。</dd>
+    <dt>运行物理仿真</dt><dd>运行后拖住可动物体施力，松开后观察重力、接触与关节响应。「重置」恢复模型初始状态。</dd></dl>
+  </dialog>
+  <script type="module" src="./app.js"></script>
+</body></html>

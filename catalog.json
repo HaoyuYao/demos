@@ -1,0 +1,346 @@
+[
+  {
+    "id": "01",
+    "slug": "01_magazine_stacking",
+    "title": "杂志叠放",
+    "description": "收集并叠放桌面杂志",
+    "width": 640,
+    "height": 480,
+    "duration": 12.0,
+    "fps": 30,
+    "video": "./scenes/01_magazine_stacking/source.mp4",
+    "glb": "./scenes/01_magazine_stacking/scene.glb",
+    "frame": "./frames/01.jpg",
+    "camera": {
+      "name": "frame_000",
+      "position": [
+        0.198161632,
+        -0.396208435,
+        1.31367862
+      ],
+      "fx": 378.793159,
+      "fy": 515.09897,
+      "cx": 319.5,
+      "cy": 239.5,
+      "orbitDistance": 0.55,
+      "quat": [
+        0.986833572,
+        0.160028845,
+        0.0148990732,
+        0.0181174204
+      ]
+    },
+    "physics": "./scenes/01_magazine_stacking/physics.zip"
+  },
+  {
+    "id": "02",
+    "slug": "02_drawer_sorting",
+    "title": "抽屉整理",
+    "description": "拉开抽屉并整理小件",
+    "width": 640,
+    "height": 480,
+    "duration": 9.0,
+    "fps": 30,
+    "video": "./scenes/02_drawer_sorting/source.mp4",
+    "glb": "./scenes/02_drawer_sorting/scene.glb",
+    "frame": "./frames/02.jpg",
+    "camera": {
+      "name": "first_frame",
+      "position": [
+        0.0054867999,
+        -0.40270838,
+        1.3998768
+      ],
+      "fx": 320.25839,
+      "fy": 320.25839,
+      "cx": 315.167751,
+      "cy": 109.10650000000001,
+      "orbitDistance": 0.85,
+      "xyaxes": [
+        0.98756695,
+        0.14280114,
+        0.065721579,
+        -0.091603853,
+        0.18301295,
+        0.9788335
+      ]
+    },
+    "physics": "./scenes/02_drawer_sorting/physics.zip"
+  },
+  {
+    "id": "03",
+    "slug": "03_towel_stack",
+    "title": "毛巾折叠",
+    "description": "在已有衣物叠旁折叠毛巾",
+    "width": 640,
+    "height": 480,
+    "duration": 12.0,
+    "fps": 30,
+    "video": "./scenes/03_towel_stack/source.mp4",
+    "glb": "./scenes/03_towel_stack/scene.glb",
+    "frame": "./frames/03.jpg",
+    "camera": {
+      "name": "first_frame",
+      "position": [
+        0.0,
+        -0.417831325,
+        0.68
+      ],
+      "fx": 510.0,
+      "fy": 510.0,
+      "cx": 320.0,
+      "cy": 240.0,
+      "orbitDistance": 0.75,
+      "xyaxes": [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.852010577,
+        0.523524571
+      ]
+    },
+    "physics": "./scenes/03_towel_stack/physics.zip"
+  },
+  {
+    "id": "04",
+    "slug": "04_fruit_into_tray",
+    "title": "苹果入托盘",
+    "description": "将多个苹果逐个移入托盘",
+    "width": 1280,
+    "height": 800,
+    "duration": 36.0,
+    "fps": 30,
+    "video": "./scenes/04_fruit_into_tray/source.mp4",
+    "glb": "./scenes/04_fruit_into_tray/scene.glb",
+    "frame": "./frames/04.jpg",
+    "camera": {
+      "name": "rgb_pose_perspective",
+      "position": [
+        0.035457168,
+        -0.15135108,
+        1.1791083
+      ],
+      "fx": 478.7757246715003,
+      "fy": 478.7757246715003,
+      "cx": 636.4086625198375,
+      "cy": 357.40782585936535,
+      "orbitDistance": 0.46,
+      "quat": [
+        0.99763441,
+        0.028870285,
+        -0.0035389927,
+        0.062286362
+      ],
+      "radial": 0.07490137438176801
+    },
+    "physics": "./scenes/04_fruit_into_tray/physics.zip"
+  },
+  {
+    "id": "05",
+    "slug": "05_block_handover",
+    "title": "方块交接",
+    "description": "方块双手交接后放入盒内",
+    "width": 1280,
+    "height": 800,
+    "duration": 19.0,
+    "fps": 30,
+    "video": "./scenes/05_block_handover/source.mp4",
+    "glb": "./scenes/05_block_handover/scene.glb",
+    "frame": "./frames/05.jpg",
+    "camera": {
+      "name": "first_frame_rectilinear",
+      "position": [
+        0.0787852238,
+        -0.187713724,
+        1.28001106
+      ],
+      "fx": 568.5668456251176,
+      "fy": 568.5668456251176,
+      "cx": 638.260838789222,
+      "cy": 396.85508053043054,
+      "orbitDistance": 0.66,
+      "xyaxes": [
+        0.977240262,
+        -0.030719807,
+        -0.209899414,
+        0.122383236,
+        0.889839673,
+        0.439553978
+      ],
+      "radial": 0.006997699929419752
+    },
+    "physics": "./scenes/05_block_handover/physics.zip"
+  },
+  {
+    "id": "06",
+    "slug": "06_discs_into_containers",
+    "title": "圆件分装",
+    "description": "将小圆件分装入透明盒",
+    "width": 1280,
+    "height": 720,
+    "duration": 30.0,
+    "fps": 30,
+    "video": "./scenes/06_discs_into_containers/source.mp4",
+    "glb": "./scenes/06_discs_into_containers/scene.glb",
+    "frame": "./frames/06.jpg",
+    "camera": {
+      "name": "first_frame",
+      "position": [
+        0.0,
+        -0.25999999,
+        0.358999997
+      ],
+      "fx": 560.0,
+      "fy": 560.0,
+      "cx": 640.0,
+      "cy": 360.0,
+      "orbitDistance": 0.45,
+      "xyaxes": [
+        0.999837995,
+        0.0145614287,
+        0.0105794966,
+        -0.0179989152,
+        0.808885932,
+        0.587689996
+      ]
+    },
+    "physics": "./scenes/06_discs_into_containers/physics.zip"
+  },
+  {
+    "id": "07",
+    "slug": "07_cut_open_parcel",
+    "title": "纸箱拆封",
+    "description": "割开胶带并打开纸箱和包装",
+    "width": 1280,
+    "height": 720,
+    "duration": 43.0,
+    "fps": 30,
+    "video": "./scenes/07_cut_open_parcel/source.mp4",
+    "glb": "./scenes/07_cut_open_parcel/scene.glb",
+    "frame": "./frames/07.jpg",
+    "camera": {
+      "name": "First_frame",
+      "position": [
+        -0.01779921716,
+        -0.2379348549,
+        1.102333618
+      ],
+      "fx": 507.0192390680435,
+      "fy": 507.0192390680435,
+      "cx": 640.0,
+      "cy": 360.0,
+      "orbitDistance": 0.62,
+      "xyaxes": [
+        0.990795245,
+        -0.1346970089,
+        0.01347213225,
+        0.1067410368,
+        0.8385887456,
+        0.5342052665
+      ]
+    },
+    "physics": "./scenes/07_cut_open_parcel/physics.zip"
+  },
+  {
+    "id": "08",
+    "slug": "08_sauce_to_cup",
+    "title": "调料入杯",
+    "description": "操作调料瓶、杯子和盖子",
+    "width": 1280,
+    "height": 720,
+    "duration": 35.0,
+    "fps": 30,
+    "video": "./scenes/08_sauce_to_cup/source.mp4",
+    "glb": "./scenes/08_sauce_to_cup/scene.glb",
+    "frame": "./frames/08.jpg",
+    "camera": {
+      "name": "frame_0000",
+      "position": [
+        0.0,
+        0.0,
+        1.1385465
+      ],
+      "fx": 556.797350665884,
+      "fy": 556.797350665884,
+      "cx": 640.0,
+      "cy": 360.0,
+      "orbitDistance": 0.6,
+      "xyaxes": [
+        0.99994755,
+        0.0095648617,
+        0.0036595678,
+        -0.0097394027,
+        0.77770805,
+        0.62855017
+      ]
+    },
+    "physics": "./scenes/08_sauce_to_cup/physics.zip"
+  },
+  {
+    "id": "09",
+    "slug": "09_trigger_sprayer",
+    "title": "扳机喷壶",
+    "description": "使用带扳机的喷壶照料盆栽",
+    "width": 1280,
+    "height": 720,
+    "duration": 37.633333,
+    "fps": 30,
+    "video": "./scenes/09_trigger_sprayer/source.mp4",
+    "glb": "./scenes/09_trigger_sprayer/scene.glb",
+    "frame": "./frames/09.jpg",
+    "camera": {
+      "name": "first_frame",
+      "position": [
+        0.0,
+        0.0,
+        1.28999996
+      ],
+      "fx": 526.8301437259396,
+      "fy": 526.8301437259396,
+      "cx": 640.0,
+      "cy": 360.0,
+      "orbitDistance": 0.95,
+      "quat": [
+        0.698999584,
+        0.577462912,
+        -0.257416278,
+        -0.33417511
+      ]
+    },
+    "physics": "./scenes/09_trigger_sprayer/physics.zip"
+  },
+  {
+    "id": "10",
+    "slug": "10_dough_and_bowls",
+    "title": "面团与碗",
+    "description": "配合两个金属盆混合面粉和水",
+    "width": 1280,
+    "height": 720,
+    "duration": 26.760067,
+    "fps": 30,
+    "video": "./scenes/10_dough_and_bowls/source.mp4",
+    "glb": "./scenes/10_dough_and_bowls/scene.glb",
+    "frame": "./frames/10.jpg",
+    "camera": {
+      "name": "First_frame",
+      "position": [
+        -0.090364,
+        -0.283197,
+        0.491631
+      ],
+      "fx": 955.0,
+      "fy": 955.0,
+      "cx": 640.0,
+      "cy": 360.0,
+      "orbitDistance": 0.6,
+      "quat": [
+        0.97416323,
+        0.21266641,
+        0.014587928,
+        -0.074606679
+      ]
+    },
+    "physics": "./scenes/10_dough_and_bowls/physics.zip"
+  }
+]
