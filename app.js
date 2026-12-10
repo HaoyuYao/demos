@@ -36,12 +36,13 @@ function setFocus(card){
 function visualExpand(card,active){
   buttonIcon(card.querySelector('.expand'),active?'collapse':'expand',active?'返回三栏对照':'放大'+card.querySelector('h3').textContent);
 }
-for(const item of scenes){
+$('sceneCount').textContent=String(scenes.length);
+for(const [index,item] of scenes.entries()){
   const button=document.createElement('button');
   button.className='scene-item';button.dataset.id=item.id;
   const img=new Image();img.className='thumb';img.alt='';img.src=item.frame;
   const label=document.createElement('span'),num=document.createElement('small'),name=document.createElement('strong');
-  num.className='scene-num mono';num.textContent=item.id;name.textContent=item.title;
+  num.className='scene-num mono';num.textContent=String(index+1).padStart(2,'0');name.textContent=item.title;
   label.append(num,name);button.append(img,label);
   button.onclick=()=>openScene(item);
   $('scenes').append(button);

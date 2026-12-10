@@ -1,5 +1,38 @@
 [
   {
+    "id": "soft-legos",
+    "slug": "real2sim_soft_legos",
+    "title": "软积木拼拆",
+    "description": "拼接与拆分桌面上的软积木",
+    "width": 1920,
+    "height": 1080,
+    "duration": 52.56666666666667,
+    "fps": 30,
+    "video": "./scenes/real2sim_soft_legos/real2sim_soft_legos.mp4",
+    "glb": "./scenes/real2sim_soft_legos/scene.glb",
+    "frame": "./frames/soft-legos.jpg",
+    "camera": {
+      "name": "first_frame",
+      "position": [
+        0.529692836,
+        -0.843864641,
+        0.52
+      ],
+      "fx": 1257.7599134970076,
+      "fy": 1257.7599134970076,
+      "cx": 960,
+      "cy": 540,
+      "orbitDistance": 1.1238692240824917,
+      "quat": [
+        0.843319243,
+        0.478656874,
+        0.198856618,
+        0.141972873
+      ]
+    },
+    "physics": "./scenes/real2sim_soft_legos/physics.zip"
+  },
+  {
     "id": "01",
     "slug": "01_magazine_stacking",
     "title": "杂志叠放",
