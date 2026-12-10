@@ -89,6 +89,13 @@ async function openScene(entry){
   $('simTime').textContent='0.00 s';
   initPicker([],()=>{});selectInfo(null);
   for(const b of document.querySelectorAll('.scene-item'))b.setAttribute('aria-current',String(b.dataset.id===entry.id));
+  const list=$('scenes');
+  const active=list.querySelector('[aria-current="true"]').getBoundingClientRect();
+  const bounds=list.getBoundingClientRect();
+  list.scrollBy({
+    top: Math.min(0, active.top-bounds.top) + Math.max(0, active.bottom-bounds.bottom),
+    left: Math.min(0, active.left-bounds.left) + Math.max(0, active.right-bounds.right)
+  });
   $('title').textContent=entry.title;
   $('description').textContent=entry.description;
   $('slug').textContent=entry.slug;

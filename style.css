@@ -6,3 +6,30 @@ dialog{width:min(520px,90vw);border:1px solid var(--border);border-radius:11px;p
 @media(max-width:1180px){.layout{grid-template-columns:178px minmax(0,1fr)}aside{padding:23px 7px}.scene-item{gap:8px}.thumb{width:42px;height:36px}main{padding-inline:15px}.panels{gap:8px}.card-head{gap:4px}.card-head,.card-foot{padding-inline:6px}.metadata{gap:10px}}
 @media(max-width:960px){.layout{display:block}aside{border:0;border-bottom:1px solid var(--border);padding:8px 14px}.side-title{display:none}nav{display:flex;overflow-x:auto;gap:5px}.scene-item{width:auto;flex:none;padding:5px 8px}.scene-num{display:none}.thumb{width:33px;height:27px}.scene-item strong{font-size:13px}.scene-heading{padding-bottom:15px}main{padding-top:18px}}
 @media(max-width:720px){.panels{grid-template-columns:1fr}.card-head,.card-foot{padding-inline:12px}.stage{max-height:65vh}.metadata{display:none}.topbar{padding:0 12px;height:54px;gap:10px}.brand strong{font-size:20px}.help{padding:5px 8px}.product{font-size:13px}.console,.inspector{padding:15px}.toolbar{justify-content:flex-start}.workspace-head{padding-top:15px}.focus-mode .card.focused .stage{height:62vh}.scene-heading h1{font-size:27px}.scene-item span{gap:0}.scene-heading p{font-size:13px}}
+
+@media (min-width: 961px) {
+  .topbar { position: sticky; top: 0; z-index: 5; }
+  #library {
+    position: sticky;
+    top: 61px;
+    align-self: start;
+    display: flex;
+    flex-direction: column;
+    height: calc(100vh - 61px);
+    height: calc(100dvh - 61px);
+  }
+  .collapsed #library { display: none; }
+  #scenes {
+    min-height: 0;
+    overflow-y: auto;
+    overscroll-behavior-y: contain;
+    scrollbar-gutter: stable;
+    align-content: start;
+    grid-auto-rows: max-content;
+    padding: 3px;
+  }
+  #scenes::-webkit-scrollbar { width: 10px; }
+  #scenes::-webkit-scrollbar-track { background: #edf2f3; border-radius: 6px; }
+  #scenes::-webkit-scrollbar-thumb { background: #849b9f; border: 2px solid #edf2f3; border-radius: 6px; }
+  #scenes::-webkit-scrollbar-thumb:hover { background: #516f74; }
+}
